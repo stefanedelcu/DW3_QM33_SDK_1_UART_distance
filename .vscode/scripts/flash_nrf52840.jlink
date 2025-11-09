@@ -1,0 +1,7 @@
+si 1
+speed 4000
+device nRF52840_xxaa
+loadfile /Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/DWM3001CDK-QANI-FreeRTOS.hex
+r
+g
+exit
