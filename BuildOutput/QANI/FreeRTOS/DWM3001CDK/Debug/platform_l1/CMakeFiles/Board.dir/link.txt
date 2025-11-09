@@ -1,0 +1,2 @@
+/usr/local/bin/arm-none-eabi-ar qc libBoard.a CMakeFiles/Board.dir/FreeRTOS/DWM3001CDK.c.obj CMakeFiles/Board.dir/platform_l1_config.c.obj CMakeFiles/Board.dir/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/Src/Boards/Src/Common/helper_platform_l1_config.c.obj
+/usr/local/bin/arm-none-eabi-ranlib libBoard.a

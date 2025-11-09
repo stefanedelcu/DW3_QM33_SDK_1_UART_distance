@@ -1,0 +1,2 @@
+/usr/local/bin/arm-none-eabi-ar qc libfira_qani.a CMakeFiles/fira_qani.dir/fira_niq.c.obj CMakeFiles/fira_qani.dir/simple_i2c.c.obj CMakeFiles/fira_qani.dir/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/Src/Boards/Src/DWM3001CDK/platform_l1_config.c.obj CMakeFiles/fira_qani.dir/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/Src/Boards/Src/Common/helper_platform_l1_config.c.obj
+/usr/local/bin/arm-none-eabi-ranlib libfira_qani.a

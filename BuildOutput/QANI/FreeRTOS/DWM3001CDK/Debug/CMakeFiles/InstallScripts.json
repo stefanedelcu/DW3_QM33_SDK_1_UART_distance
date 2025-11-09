@@ -1,0 +1,26 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/qhal/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/qplatform/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/ProjectDefinition/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/Nordic/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/FreeRTOS/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/OSAL/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/OSAL/qosal/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/AppConfig/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/UWB/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/UWB/qmath/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/platform_l1/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/HAL/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/AppCommon/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/BLE/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/Helpers/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/Comm/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/AppFira/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/fira_qani/cmake_install.cmake",
+		"/Users/stefannedelcu/Documents/DW3_QM33_SDK_1/SDK/Firmware/DW3_QM33_SDK_1.1.1/BuildOutput/QANI/FreeRTOS/DWM3001CDK/Debug/SoftDeviceNrfx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
