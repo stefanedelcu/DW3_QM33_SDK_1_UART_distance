@@ -1,7 +1,7 @@
 {
     "example": "QANI",
     "board": "DWM3001CDK",
-    "cpu": "nrf52833",
+    "cpu": "nrf52840",
     "build": "Debug",
     "flags": ""
 }

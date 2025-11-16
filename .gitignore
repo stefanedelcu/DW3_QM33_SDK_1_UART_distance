@@ -1,0 +1,55 @@
+# Build Output Directories
+BuildOutput/
+
+# IDE/Editor files
+.vscode/launch.json
+.vscode/settings.json
+*.swp
+*.swo
+*~
+
+# Compiled Object files
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.d
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+compile_commands.json
+
+# Library files
+*.a
+*.lib
+
+# Temporary files
+*.tmp
+*.temp
+*_tmp*
+
+# Log files
+*.log
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Debug files
+*.gdb
+*.jlink
